@@ -15,6 +15,7 @@
     "react-dom": "^19.2.1"
   },
   "devDependencies": {
+    "@netlify/functions": "^2.0.0",
     "@stackbit/cms-contentful": "^1.0.0",
     "@stackbit/types": "^2.0.0",
     "@tailwindcss/postcss": "^4.0.0",
